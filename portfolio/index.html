@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyril Anne L. Pogoy | IT Student Portfolio</title>
+    <!-- Modern Font Pairings -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+    <!-- Hidden Checkbox for Pure CSS Drawer Toggle -->
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-checkbox">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-header">
+            <!-- Hamburger Button inside Sidebar -->
+            <label for="sidebar-toggle" class="hamburger" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <!-- Logo inside Sidebar Header -->
+            <div class="top-logo">
+                My <span>Portfolio</span>
+            </div>
+        </div>
+
+        <div class="student-mini">
+            <img src="image (2).jpg" alt="Cyril Anne" class="mini-avatar-img">
+            <div class="mini-info">
+                <h3>Cyril Anne</h3>
+                <p>IT Student</p>
+            </div>
+        </div>
+
+        <nav class="side-nav">
+            <a href="#home">⌂ <span>Home</span></a>
+            <a href="#about">◉ <span>About Me</span></a>
+            <a href="#skills">◇ <span>Skills</span></a>
+            <a href="#education">▣ <span>Education</span></a>
+            <a href="#projects">◆ <span>Projects</span></a>
+            <a href="#favorites">★ <span>My Favorites</span></a>
+            <a href="#links">↗ <span>Learning Resources</span></a>
+            <a href="#contact">✉ <span>Contact</span></a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p class="sidebar-quote-mini">“Errors are just stepping stones to a working system - Anonymous”</p>
+            <p>BS Information Technology</p>
+            <small>Davao del Sur State College</small>
+        </div>
+
+    </aside>
+
+    <!-- Transparent Overlay (click outside to close drawer) -->
+    <label for="sidebar-toggle" class="overlay" id="overlay"></label>
+
+    <!-- ================= TOP BAR ================= -->
+
+    <header class="topbar">
+        <!-- Hamburger Button + Logo Group for Main Screen -->
+        <div class="topbar-left">
+            <label for="sidebar-toggle" class="hamburger header-hamburger" aria-label="Open Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <div class="top-logo">
+                My <span>Portfolio</span>
+            </div>
+        </div>
+
+        <div class="topbar-actions">
+            <!-- Dark / Light Mode Toggle Button -->
+            <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle Dark and Light Mode" onclick="toggleTheme()">
+                <span class="theme-icon moon-icon">🌙</span>
+                <span class="theme-icon sun-icon">☀️</span>
+                <span class="theme-label">Theme</span>
+            </button>
+
+            <span class="status-badge-mini">
+                <span class="pulse-dot"></span> Available for Internship
+            </span>
+
+            <a href="#contact" class="top-contact">
+                Let's Connect
+            </a>
+        </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO ================= -->
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-tag-row">
+                        <span class="hero-status-pill">
+                            <span class="pulse-dot"></span> 3rd Year BSIT Student • Davao del Sur State College
+                        </span>
+                    </div>
+
+                    <p class="small-title">WELCOME TO MY PORTFOLIO</p>
+                    <h1>Hi, I'm <span>Cyril Anne</span></h1>
+                    <h2>Information Technology Student &amp; Aspiring Developer</h2>
+                    
+                    <!-- USER'S PERSONAL QUOTE CALLOUT -->
+                    <div class="hero-quote-card">
+                        <span class="quote-glyph">“</span>
+                        <div class="quote-content">
+                            <p class="quote-text">Errors are just stepping stones to a working system </p>
+                             
+                            <span class="quote-caption">— Anonymous</span>
+                        </div>
+                    </div>
+
+                    <p class="hero-description">
+                        Passionate about software architecture, database management, and web systems development. 
+                        Dedicated to translating real-world operational challenges into scalable, intuitive digital solutions 
+                        through clean code and continuous learning.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn primary">View My Projects</a>
+                        <a href="#about" class="btn outline">About Cyril</a>
+                        <a href="#contact" class="btn subtle">Get in Touch</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">3rd</span>
+                            <span class="stat-label">Year Standing</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">5+</span>
+                            <span class="stat-label">Academic Projects</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">8+</span>
+                            <span class="stat-label">Tech Stacks</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100%</span>
+                            <span class="stat-label">Dedication</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Java SE</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>UI/UX</span>
+                        <span>Systems Analysis</span>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <div class="glow-circle"></div>
+                    <img src="image (2).jpg" alt="Cyril Anne L. Pogoy">
+                    <div class="hero-badge-float">
+                        <span class="badge-icon">⚡</span>
+                        <div>
+                            <strong>BSIT Major</strong>
+                            <small>Web &amp; Systems</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ABOUT ME ================= -->
+
+        <section id="about" class="about-grid">
+            <div class="about-text">
+                <p class="section-tag">GET TO KNOW ME</p>
+                <h2 class="section-title">About <span>Me</span></h2>
+                
+                <h3>Passionate About Building Practical Digital Solutions</h3>
+                <p>
+                    I am currently a 3rd-year Bachelor of Science in Information Technology student at 
+                    <strong>Davao del Sur State College (DSSC)</strong>. My academic journey focuses on understanding 
+                    both backend data persistence and intuitive frontend user interfaces.
+                </p>
+                <p>
+                    From building relational database management systems in Java to developing web portals using PHP 
+                    and MySQL, I enjoy the entire lifecycle of software engineering — analyzing requirements, designing 
+                    database schemas (ERDs), and writing maintainable code.
+                </p>
+
+                <!-- Core IT Competency Pillars -->
+                <div class="competency-pillars">
+                    <div class="pillar">
+                        <span class="pillar-icon">💻</span>
+                        <div>
+                            <h4>Software Engineering</h4>
+                            <p>Java desktop architectures &amp; OOP principles</p>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-icon">🌐</span>
+                        <div>
+                            <h4>Web Technologies</h4>
+                            <p>Full-stack web applications with PHP &amp; MySQL</p>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-icon">🗄️</span>
+                        <div>
+                            <h4>Database Management</h4>
+                            <p>Relational schema design, normalization, &amp; queries</p>
+                        </div>
+                    </div>
+                    <div class="pillar">
+                        <span class="pillar-icon">📊</span>
+                        <div>
+                            <h4>System Analysis</h4>
+                            <p>Translating business rules into software specifications</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Summary Info Card -->
+            <div class="info-cards">
+                <div class="info-card-block">
+                    <div class="info-item">
+                        <span class="card-num">01 </span>
+                        <h3>Full Name</h3>
+                        <p>Cyril Anne L. Pogoy</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="card-num">02 </span>
+                        <h3>Current Degree</h3>
+                        <p>BS Information Technology</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="card-num">03 </span>
+                        <h3>Current Institution</h3>
+                        <p>Davao del Sur State College</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="card-num">04 </span>
+                        <h3>High School Alma Mater</h3>
+                        <p>Sacub National High School (GAS)</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="card-num">05 </span>
+                        <h3>Email Address</h3>
+                        <p>cyrilannepogoy@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <span class="card-num">06 </span>
+                        <h3>Personal Motto</h3>
+                        <p>“Errors are just stepping stones to a working system”</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SKILLS ================= -->
+
+        <section id="skills" class="dark-section">
+            <div class="section-heading">
+                <p class="section-tag">TECHNICAL CAPABILITIES</p>
+                <h2>Skills &amp; <span>Proficiencies</span></h2>
+                <p class="section-subtitle">
+                    A comprehensive breakdown of technical competencies honed through collegiate laboratory courses, 
+                    capstone system implementations, and self-directed software development.
+                </p>
+            </div>
+
+            <div class="skills-categorized">
+                
+                <!-- Category: Web & Frontend -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <span class="cat-icon">🌐</span>
+                        <h3>Web &amp; Interface Engineering</h3>
+                    </div>
+                    <div class="skills-grid-inner">
+                        <div class="skill-card">
+                            <div class="skill-icon">HTML</div>
+                            <div class="skill-info">
+                                <div class="skill-head">
+                                    <h3>HTML Semantic Layouts</h3>
+                                    <span class="skill-pct">90%</span>
+                                </div>
+                                <p>Accessible DOM structure, forms, and responsive tags</p>
+                                <div class="progress"><span style="width: 90%"></span></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">CSS</div>
+                            <div class="skill-info">
+                                <div class="skill-head">
+                                    <h3>CSS &amp; Modern Layouts</h3>
+                                    <span class="skill-pct">85%</span>
+                                </div>
+                                <p>Flexbox, Grid, custom glassmorphism, animations &amp; dark mode</p>
+                                <div class="progress"><span style="width: 85%"></span></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">JS</div>
+                            <div class="skill-info">
+                                <div class="skill-head">
+                                    <h3>JavaScript (ES6+)</h3>
+                                    <span class="skill-pct">75%</span>
+                                </div>
+                                <p>DOM manipulation, asynchronous fetch APIs, and event handling</p>
+                                <div class="progress"><span style="width: 75%"></span></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">UI</div>
+                            <div class="skill-info">
+                                <div class="skill-head">
+                                    <h3>UI/UX &amp; Prototyping</h3>
+                                    <span class="skill-pct">78%</span>
+                                </div>
+                                <p>Wireframing, design systems, and responsive user experience</p>
+                                <div class="progress"><span style="width: 78%"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Category: Backend & Database -->
+                <div class="skill-category">
+                    <div class="category-header">
+                        <span class="cat-icon">🗄️</span>
+                        <h3>Backend, Database &amp; Programming</h3>
+                    </div>
+                    <div class="skills-grid-inner">
+                        <div class="skill-card">
+                            <div class="skill-icon">JAVA</div>
+                            <div class="skill-info">
+                                <div class="skill-head">
+                                    <h3>Java Programming</h3>
+                                    <span class="skill-pct">75%</span>
+                                </div>
+                                <p>Object-Oriented Design, Swing GUI, and JDBC database access</p>
+                                <div class="progress"><span style="width: 75%"></span></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">PHP</div>
+                            <div class="skill-info">
+                                <div class="skill-head">
+                                    <h3>PHP Web Development</h3>
+                                    <span class="skill-pct">78%</span>
+                                </div>
+                                <p>Server-side logic, session management, and CRUD controllers</p>
+                                <div class="progress"><span style="width: 78%"></span></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">SQL</div>
+                            <div class="skill-info">
+                                <div class="skill-head">
+                                    <h3>MySQL Relational Databases</h3>
+                                    <span class="skill-pct">80%</span>
+                                </div>
+                                <p>Relational modeling, indexing, queries, &amp; foreign keys</p>
+                                <div class="progress"><span style="width: 80%"></span></div>
+                            </div>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon">SAD</div>
+                            <div class="skill-info">
+                                <div class="skill-head">
+                                    <h3>System Analysis &amp; Design</h3>
+                                    <span class="skill-pct">82%</span>
+                                </div>
+                                <p>Flowcharts, ERDs, use cases &amp; software specifications</p>
+                                <div class="progress"><span style="width: 82%"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= EDUCATION ================= -->
+
+        <section id="education" class="dark-section">
+            <div class="section-heading">
+                <p class="section-tag">ACADEMIC JOURNEY</p>
+                <h2>Education &amp; <span>Milestones</span></h2>
+            </div>
+
+            <div class="education-timeline">
+                <div class="education-item">
+                    <div class="education-year">2024 — PRESENT</div>
+                    <div class="education-details">
+                        <div class="edu-heading">
+                            <img src="dssc-logo.jpg" alt="Davao del Sur State College logo" class="edu-logo">
+                            <div class="edu-heading-content">
+                                <div class="edu-title-row">
+                                    <h3>Bachelor of Science in Information Technology</h3>
+                                    <span class="status-pill current">Active Enrollment</span>
+                                </div>
+                                <p class="edu-school">Davao del Sur State College (DSSC)</p>
+                                <span class="edu-dept">College of Information and Digital Sciences • Matti, Digos City</span>
+                            </div>
+                        </div>
+                        <div class="edu-highlights">
+                            <span>Key Focus: Web Systems &amp; Technologies</span>
+                            <span>Integrative Programming</span>
+                            <span>System Analysis &amp; Design</span>
+                            <span>Artificial Intelligence</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-item">
+                    <div class="education-year">2018 — 2024</div>
+                    <div class="education-details">
+                        <div class="edu-heading">
+                            <img src="sacub-national-high-school-logo.jpg" alt="Sacub National High School logo" class="edu-logo">
+                            <div class="edu-heading-content">
+                                <div class="edu-title-row">
+                                    <h3>Senior High and Junior High School</h3>
+                                    <span class="status-pill completed">Graduated</span>
+                                </div>
+                                <p class="edu-school">Sacub National High School</p>
+                                <span class="edu-dept">General Academic Strand (GAS)</span>
+                            </div>
+                        </div>
+                        <div class="edu-highlights">
+                            <span>Academic Honors</span>
+                            <span>Foundations in Mathematics &amp; Research</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section id="projects" class="dark-section">
+            <div class="section-heading">
+                <p class="section-tag">PORTFOLIO SHOWCASE</p>
+                <h2>Featured <span>Projects</span></h2>
+                <p class="section-subtitle">
+                    A showcase of my capstone project for BS Information Technology at Davao del Sur State College.
+                </p>
+            </div>
+
+            <div class="projects-grid single-project-grid">
+                <article class="project-card">
+                    <div class="project-img-box project-capstone-banner">
+                        <img src="osas-project-preview.png" alt="OSAS Student Evaluation System home page" class="project-img" loading="lazy">
+                        <span class="project-badge">Capstone Project</span>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-meta">
+                            <span class="project-number">CAPSTONE PROJECT</span>
+                            <span class="project-year">Web System</span>
+                        </div>
+                        <h3>OSAS Student Evaluation System</h3>
+                        <p>
+                            We developed this web-based student evaluation system together with my capstone partner for our BSIT program at Davao del Sur State College. It provides students with an online platform to complete evaluations.
+                        </p>
+
+                        <div class="project-tags" aria-label="Technologies used">
+                            <span>Laravel</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>React</span>
+                            <span>Inertia</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+
+                        <a href="https://capstone-osas.onrender.com/" class="btn-project-preview" target="_blank" rel="noopener noreferrer">View System ↗</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ================= FAVORITES ================= -->
+
+        <section id="favorites" class="dark-section">
+            <div class="section-heading">
+                <p class="section-tag">PERSONAL PERSPECTIVE</p>
+                <h2>My <span>Favorites &amp; Drives</span></h2>
+                <p class="section-subtitle">
+                    The technologies, interests, and goals that motivate my continuous development in Information Technology.
+                </p>
+            </div>
+
+            <div class="favorites-grid">
+                <div class="favorite-card">
+                    <div class="favorite-icon">💻</div>
+                    <h3>Favorite Tech</h3>
+                    <p>Web Development, PHP &amp; Laravel, Java OOP, MySQL Database Architecture</p>
+                </div>
+
+                <div class="favorite-card">
+                    <div class="favorite-icon">🎮</div>
+                    <h3>Hobbies &amp; Interests</h3>
+                    <p>Gaming, reading books, exploring emerging tech trends, UI prototyping, and technical problem solving</p>
+                </div>
+
+                <div class="favorite-card favorite-quote-card">
+                    <div class="favorite-icon">✨</div>
+                    <h3>Guiding Motto</h3>
+                    <p class="quote-body">“Errors are just stepping stones to a working system”</p>
+                    <small class="quote-sub">— Anonymous</small>
+                </div>
+
+                <div class="favorite-card">
+                    <div class="favorite-icon">🚀</div>
+                    <h3>Professional Goal</h3>
+                    <p>Graduate as a top-tier BSIT professional and architect reliable enterprise software solutions</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= LEARNING RESOURCES ================= -->
+
+        <section id="links" class="dark-section">
+            <div class="section-heading">
+                <p class="section-tag">CURATED KNOWLEDGE</p>
+                <h2>Learning <span>Resources</span></h2>
+                <p class="section-subtitle">
+                    Hand-picked developer documentation and interactive learning platforms that I frequently study.
+                </p>
+            </div>
+
+            <div class="resources-grid">
+                <a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer" class="resource-card">
+                    <div class="resource-top">
+                        <span class="resource-badge">Web Standards</span>
+                        <h3>MDN Web Docs</h3>
+                        <p>The definitive source for semantic HTML5, modern CSS3 styling, and JavaScript ECMAScript APIs.</p>
+                    </div>
+                    <span class="resource-link-text">Visit Documentation ↗</span>
+                </a>
+
+                <a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer" class="resource-card">
+                    <div class="resource-top">
+                        <span class="resource-badge">Interactive Guides</span>
+                        <h3>W3Schools</h3>
+                        <p>Quick syntax reference, interactive code playgrounds, and tutorials for web development.</p>
+                    </div>
+                    <span class="resource-link-text">Visit Documentation ↗</span>
+                </a>
+
+                <a href="https://laravel.com/docs" target="_blank" rel="noopener noreferrer" class="resource-card">
+                    <div class="resource-top">
+                        <span class="resource-badge">PHP Framework</span>
+                        <h3>Laravel Documentation</h3>
+                        <p>Official comprehensive manual for developing elegant, expressive, and robust PHP web applications.</p>
+                    </div>
+                    <span class="resource-link-text">Visit Documentation ↗</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+
+        <section id="contact" class="dark-section">
+            <div class="section-heading">
+                <p class="section-tag">INQUIRIES &amp; COLLABORATIONS</p>
+                <h2>Get in <span>Touch</span></h2>
+                <p class="section-subtitle">
+                    Open for academic collaborations, capstone software consultations, and IT internship inquiries.
+                </p>
+            </div>
+
+            <div class="contact-container">
+                
+                <!-- Contact Information Column -->
+                <div class="contact-info-col">
+                    <div class="contact-card">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Direct Email</h4>
+                            <p>cyrilannepogoy@gmail.com</p>
+                            <small>Replies typically within 24 hours</small>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-icon">🏫</span>
+                        <div>
+                            <h4>Academic Institution</h4>
+                            <p>Davao del Sur State College</p>
+                            <small>Brgy. Matti, Digos City, Davao del Sur, Philippines</small>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <span class="contact-icon">🎓</span>
+                        <div>
+                            <h4>Class Section</h4>
+                            <p>BS Information Technology (BSIT 3B)</p>
+                            <small>College of Information and Digital Sciences</small>
+                        </div>
+                    </div>
+
+                    <!-- Social Channels -->
+                    <div class="social-connect">
+                        <p>Connect on Social Platforms:</p>
+                        <div class="social-buttons">
+                            <a href="https://www.facebook.com/cyrilanne.pogoy.9" target="_blank" rel="noopener noreferrer" class="social-btn facebook">
+                                <span>Facebook Profile ↗</span>
+                            </a>
+                            <a href="https://www.instagram.com/csxaixx/" target="_blank" rel="noopener noreferrer" class="social-btn instagram">
+                                <span>Instagram Profile ↗</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Message Form -->
+                <div class="contact-form-col">
+                    <form id="contact-form">
+                        <div>
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="from_name" placeholder="e.g., Prof. Juan Dela Cruz" required>
+                        </div>
+
+                        <div>
+                            <label for="email">Your Email Address</label>
+                            <input type="email" id="email" name="reply_to" placeholder="e.g., juan.delacruz@gmail.com" required>
+                        </div>
+
+                        <div>
+                            <label for="subject">Subject / Inquiry Topic</label>
+                            <input type="text" id="subject" name="subject" placeholder="Internship Inquiry / Capstone Collaboration" required>
+                        </div>
+
+                        <div>
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message or inquiry here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            Send Message
+                        </button>
+                        <p id="contact-form-status" class="form-note" role="status" aria-live="polite">
+                            Your message will be sent directly to my inbox.
+                        </p>
+                    </form>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= PROJECT LIGHTBOX MODALS ================= -->
+
+    <!-- Modal 1: SMARTQUEUE -->
+    <div id="modal-project-1" class="modal-lightbox">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close" aria-label="Close modal">&times;</a>
+            <div class="modal-header">
+                <span class="project-number">PROJECT 01</span>
+                <h3>SMARTQUEUE - Slot Booking &amp; Queue Management</h3>
+            </div>
+            <div class="modal-img-container">
+                <img src="smartqueue.jpg" alt="SMARTQUEUE Full View">
+            </div>
+            <div class="modal-desc">
+                <p>
+                    <strong>System Overview:</strong> SMARTQUEUE is a web-based queuing portal designed for service businesses. It provides automated scheduling, reduces physical wait lines, and features an interactive booking calendar with role-based admin controls.
+                </p>
+                <div class="modal-meta-grid">
+                    <div><strong>Technology Stack:</strong> PHP, MySQL, HTML5, CSS3, JavaScript</div>
+                    <div><strong>Key Feature:</strong> Real-time slot allocation &amp; ticket generation</div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#projects" class="btn primary">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Student Information System -->
+    <div id="modal-project-2" class="modal-lightbox">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close" aria-label="Close modal">&times;</a>
+            <div class="modal-header">
+                <span class="project-number">PROJECT 02</span>
+                <h3>Student Information System</h3>
+            </div>
+            <div class="modal-img-container">
+                <img src="student.jpg" alt="Student Information System Full View">
+            </div>
+            <div class="modal-desc">
+                <p>
+                    <strong>System Overview:</strong> An academic records software program built in Java with relational MySQL connectivity. It maintains master student demographics, course enrollments, grade calculations, and faculty advisor assignments.
+                </p>
+                <div class="modal-meta-grid">
+                    <div><strong>Technology Stack:</strong> Java (Swing / OOP), MySQL, JDBC</div>
+                    <div><strong>Key Feature:</strong> Structured CRUD operations &amp; database transactions</div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#projects" class="btn primary">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Smart Event Registration -->
+    <div id="modal-project-3" class="modal-lightbox">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close" aria-label="Close modal">&times;</a>
+            <div class="modal-header">
+                <span class="project-number">PROJECT 03</span>
+                <h3>Smart Event Registration Portal</h3>
+            </div>
+            <div class="modal-img-container">
+                <img src="smart event.jpg" alt="Smart Event Registration Full View">
+            </div>
+            <div class="modal-desc">
+                <p>
+                    <strong>System Overview:</strong> A web-based registration gateway equipped with real-time attendee tracking, ticket verification, and dynamic venue capacity monitoring.
+                </p>
+                <div class="modal-meta-grid">
+                    <div><strong>Technology Stack:</strong> PHP, MySQL, HTML5, CSS3</div>
+                    <div><strong>Key Feature:</strong> Instant registration confirmation &amp; attendance reporting</div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#projects" class="btn primary">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4: Mini HR System -->
+    <div id="modal-project-4" class="modal-lightbox">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close" aria-label="Close modal">&times;</a>
+            <div class="modal-header">
+                <span class="project-number">PROJECT 04</span>
+                <h3>Mini HR &amp; Personnel System</h3>
+            </div>
+            <div class="modal-img-container">
+                <img src="mini hr.jpg" alt="Mini HR System Full View">
+            </div>
+            <div class="modal-desc">
+                <p>
+                    <strong>System Overview:</strong> A web system designed to streamline human resource activities, including personnel registration, department organization, and leave request workflows.
+                </p>
+                <div class="modal-meta-grid">
+                    <div><strong>Technology Stack:</strong> PHP, MySQL, Responsive CSS</div>
+                    <div><strong>Key Feature:</strong> Leave management and employee record archiving</div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#projects" class="btn primary">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5: Employee Management System -->
+    <div id="modal-project-5" class="modal-lightbox">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close" aria-label="Close modal">&times;</a>
+            <div class="modal-header">
+                <span class="project-number">PROJECT 05</span>
+                <h3>Employee Management System (Java)</h3>
+            </div>
+            <div class="modal-img-container">
+                <img src="employee.jpg" alt="Employee Management System Full View">
+            </div>
+            <div class="modal-desc">
+                <p>
+                    <strong>System Overview:</strong> A desktop system architected to manage corporate staffing hierarchies, department directories, payroll calculations, and attendance tracking.
+                </p>
+                <div class="modal-meta-grid">
+                    <div><strong>Technology Stack:</strong> Java, MySQL, Relational Database Modeling</div>
+                    <div><strong>Key Feature:</strong> Multi-entity querying &amp; data integrity enforcement</div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#projects" class="btn primary">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6: Library System -->
+    <div id="modal-project-6" class="modal-lightbox">
+        <div class="modal-box">
+            <a href="#projects" class="modal-close" aria-label="Close modal">&times;</a>
+            <div class="modal-header">
+                <span class="project-number">PROJECT 06</span>
+                <h3>Library Catalog &amp; Circulation System</h3>
+            </div>
+            <div class="modal-img-container">
+                <img src="library.jpg" alt="Library System Full View">
+            </div>
+            <div class="modal-desc">
+                <p>
+                    <strong>System Overview:</strong> An end-to-end library software solution that monitors book circulation, patron borrower records, fine dues, and search indexing.
+                </p>
+                <div class="modal-meta-grid">
+                    <div><strong>Technology Stack:</strong> PHP, MySQL, HTML5, CSS3</div>
+                    <div><strong>Key Feature:</strong> Automated overdue calculation &amp; title search engine</div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <a href="#projects" class="btn primary">Back to Projects</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+        <div class="footer-content">
+            <h2>Cyril Anne <span>L. Pogoy</span></h2>
+            <p>BS Information Technology Student • Davao del Sur State College</p>
+            <p class="footer-motto">Errors are just stepping stones to a working system.”</p>
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-line"></div>
+            <small>&copy; 2026 Cyril Anne L. Pogoy. All rights reserved. Crafted for Academic &amp; Professional Portfolio Presentation.</small>
+        </div>
+    </footer>
+
+    <!-- ================= THEME TOGGLE SCRIPT ================= -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+    <script>
+        const EMAILJS_SERVICE_ID = 'service_gxbfrv6';
+        const EMAILJS_TEMPLATE_ID = 'template_u4rw15v';
+        const EMAILJS_PUBLIC_KEY = '7kOGCyT4ZfCGUlCnY';
+
+        document.getElementById('contact-form').addEventListener('submit', async function(event) {
+            event.preventDefault();
+
+            const form = event.currentTarget;
+            const status = document.getElementById('contact-form-status');
+            const submitButton = form.querySelector('button[type="submit"]');
+            const hasEmailJSConfig = [EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY]
+                .every(value => value && !value.startsWith('YOUR_'));
+
+            if (!hasEmailJSConfig) {
+                status.textContent = 'Add your EmailJS service ID, template ID, and public key in this page to enable sending.';
+                return;
+            }
+
+            if (!window.emailjs) {
+                status.textContent = 'The email service could not be loaded. Please try again later.';
+                return;
+            }
+
+            submitButton.disabled = true;
+            status.textContent = 'Sending your message...';
+
+            try {
+                window.emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+                const templateParams = {
+                    from_name: form.elements.from_name.value.trim(),
+                    reply_to: form.elements.reply_to.value.trim(),
+                    subject: form.elements.subject.value.trim(),
+                    message: form.elements.message.value.trim()
+                };
+                await window.emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams);
+                status.textContent = 'Your message was sent to cyrilannepogoy@gmail.com.';
+                form.reset();
+            } catch (error) {
+                console.error('EmailJS contact form error:', error);
+                status.textContent = 'Your message could not be sent. Please try again or email cyrilannepogoy@gmail.com directly.';
+            } finally {
+                submitButton.disabled = false;
+            }
+        });
+
+        function toggleTheme() {
+            document.body.classList.toggle('light-mode');
+            const isLight = document.body.classList.contains('light-mode');
+            localStorage.setItem('portfolio-theme', isLight ? 'light' : 'dark');
+        }
+
+        // Initialize Theme: ALWAYS DEFAULT TO DARK MODE on Live Server
+        (function() {
+            const savedTheme = localStorage.getItem('portfolio-theme');
+            if (savedTheme === 'light') {
+                document.body.classList.add('light-mode');
+            } else {
+                document.body.classList.remove('light-mode');
+            }
+        })();
+    </script>
+
+</body>
+</html>
